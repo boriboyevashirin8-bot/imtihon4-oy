@@ -14,15 +14,18 @@
       <div class="flex justify-between items-center flex-wrap gap-4">
         <div class="min-[750px]:block max-w-[400px]">
           <img
+            id="logo"
             class="w-full transition duration-300 ease-in-out hover:brightness-75 hover:drop-shadow-lg hover:scale-105"
             src="./img/logo (2).svg"
             alt="rasm"
           />
         </div>
+
         <navgatsiya
-          class="flex items-center justify-center gap-2 flex-wrap mx-auto text-[50px] font-bold"
+          id="desktop-menu"
+          class="flex items-center justify-center gap-2 flex-wrap mx-auto text-[50px] font-bold hidden min-[1024px]:flex"
         >
-          <ul class="hidden min-[1024px]:flex gap-28 text-sm">
+          <ul class="flex gap-28 text-sm">
             <li class="relative group transition-all duration-300 ease-in-out">
               <a
                 href="#"
@@ -81,7 +84,10 @@
           </ul>
         </navgatsiya>
 
-        <div class="flex items-center space-x-3 bg-gray-50 p-4 gap-15">
+        <div
+          id="right-side"
+          class="flex items-center space-x-3 bg-gray-50 p-4 gap-15 min-[1024px]:flex hidden"
+        >
           <img src="./img/search.svg" alt="rasm" />
 
           <button
@@ -122,8 +128,78 @@
             </svg>
           </button>
         </div>
+
+        <button id="hamburger" class="block md:hidden focus:outline-none">
+          <svg
+            id="hamburger-icon"
+            class="w-8 h-8 text-gray-800"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+          <svg
+            id="close-icon"
+            class="hidden w-8 h-8 text-gray-800"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
       </div>
     </header>
+
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 bg-white z-50 hidden flex flex-col p-6 md:hidden overflow-y-auto"
+    >
+      <nav class="flex flex-col gap-6 text-gray-900 font-bold text-2xl">
+        <a href="#" class="hover:text-blue-500 transition">Asosiy</a>
+        <a href="#" class="hover:text-blue-500 transition">Kurslarimiz</a>
+        <a href="#" class="hover:text-blue-500 transition">Blog</a>
+        <a href="#" class="hover:text-blue-500 transition">Biz haqimizda</a>
+        <a href="#" class="hover:text-blue-500 transition">Bog’lanish</a>
+      </nav>
+    </div>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const desktopMenu = document.getElementById("desktop-menu");
+      const rightSide = document.getElementById("right-side");
+      const hamburgerIcon = document.getElementById("hamburger-icon");
+      const closeIcon = document.getElementById("close-icon");
+
+      hamburger.addEventListener("click", () => {
+        if (mobileMenu.classList.contains("hidden")) {
+          mobileMenu.classList.remove("hidden");
+          desktopMenu.classList.add("hidden");
+          rightSide.classList.add("hidden");
+          hamburgerIcon.classList.add("hidden");
+          closeIcon.classList.remove("hidden");
+        } else {
+          mobileMenu.classList.add("hidden");
+          desktopMenu.classList.remove("hidden");
+          rightSide.classList.remove("hidden");
+          hamburgerIcon.classList.remove("hidden");
+          closeIcon.classList.add("hidden");
+        }
+      });
+    </script>
+
     <main>
       <!-- Hero Section -->
       <section
@@ -490,47 +566,67 @@
 
       <!-- Statistika section -->
       <section
-        class="bg-blue-600 text-white w-full max-w-[1920px] h-[478px] opacity-100 mx-auto flex items-center justify-center px-4"
+        class="bg-blue-600 text-white w-full max-w-[1920px] h-auto md:h-[478px] opacity-100 mx-auto flex items-center justify-center px-4 py-10 md:py-0"
       >
-        <div class="text-center w-full">
-          <h2 class="text-[40px] md:text-4xl font-semibold mb-2 leading-snug">
+        <div class="text-center w-full max-w-6xl mx-auto">
+          <h2
+            class="text-3xl sm:text-4xl md:text-[40px] font-semibold mb-2 leading-snug"
+          >
             <span class="font-bold">
-              Shiddat bilan o‘sayotgan <br />Khan Academy</span
-            >
+              Shiddat bilan o‘sayotgan <br />Khan Academy
+            </span>
           </h2>
-          <p class="text-[20px] md:text-base text-blue-100 mb-10 mt-[20px]">
+          <p
+            class="text-base sm:text-lg md:text-[20px] text-blue-200 mb-10 mt-5 max-w-xl mx-auto"
+          >
             We're dedicated to improving the experience and performance of
             Webbrain UI
           </p>
 
           <!-- Statistik raqamlar -->
           <div
-            class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center w-full max-w-5xl mx-auto"
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center w-full max-w-5xl mx-auto"
           >
             <div>
               <div class="text-3xl mb-2"><i class="fas fa-download"></i></div>
-              <div class="text-[55px] font-bold">1.2M</div>
-              <div class="text-[18px] mt-1">Download per month</div>
+              <div class="text-4xl sm:text-5xl md:text-[55px] font-bold">
+                1.2M
+              </div>
+              <div class="text-sm sm:text-base md:text-[18px] mt-2">
+                Download per month
+              </div>
             </div>
 
             <div class="border-l border-r border-blue-300 px-4">
               <div class="text-3xl mb-2"><i class="fab fa-github"></i></div>
-              <div class="text-[55px] font-bold">25.1K</div>
-              <div class="text-[18px] mt-1">GitHub stars</div>
+              <div class="text-4xl sm:text-5xl md:text-[55px] font-bold">
+                25.1K
+              </div>
+              <div class="text-sm sm:text-base md:text-[18px] mt-2">
+                GitHub stars
+              </div>
             </div>
 
             <div>
               <div class="text-3xl mb-2">
                 <i class="fas fa-user-friends"></i>
               </div>
-              <div class="text-[55px] font-bold">14</div>
-              <div class="text-[18px] mt-1">Core contributors</div>
+              <div class="text-4xl sm:text-5xl md:text-[55px] font-bold">
+                14
+              </div>
+              <div class="text-sm sm:text-base md:text-[18px] mt-2">
+                Core contributors
+              </div>
             </div>
 
             <div class="border-l border-blue-300 px-4">
               <div class="text-3xl mb-2"><i class="fab fa-discord"></i></div>
-              <div class="text-[55px] font-bold">6.2K</div>
-              <div class="text-[18px] mt-1">Discord members</div>
+              <div class="text-4xl sm:text-5xl md:text-[55px] font-bold">
+                6.2K
+              </div>
+              <div class="text-sm sm:text-base md:text-[18px] mt-2">
+                Discord members
+              </div>
             </div>
           </div>
         </div>
@@ -627,13 +723,17 @@
 
       <section class="py-16 px-4 md:px-10 bg-blue-600">
         <div class="max-w-4xl mx-auto text-center space-y-6">
-          <h1 class="text-[54px] md:text-4xl text-white font-bold mt-[20px] ">
+          <h1 class="text-[54px] md:text-4xl text-white font-bold mt-[20px]">
             Hamkorlik qilishga tayyormisiz?
           </h1>
 
-          <p class="text-[18px] md:text-base text-blue-100 max-w-2xl mx-auto mt-[16px]">
-            Our maintainers devote their time, effort, and heart to ensure <br>
-            Weabrain UI keeps getting better. Support us by donating to our <br>
+          <p
+            class="text-[18px] md:text-base text-blue-100 max-w-2xl mx-auto mt-[16px]"
+          >
+            Our maintainers devote their time, effort, and heart to ensure
+            <br />
+            Weabrain UI keeps getting better. Support us by donating to our
+            <br />
             collective.
           </p>
 
@@ -715,86 +815,119 @@
 
 
       <!--Loihalar section -->
-<section class="bg-white text-center py-16 px-4">
-    <p class="text-[12px] font-semibold text-blue-600 uppercase tracking-wide">Premium Components</p>
-    <h1 class="mt-2 text-[60px] md:text-4xl font-bold text-gray-800">
-      Bizning <span class="text-blue-600">loyihalar</span>
-    </h1>
-    <p class="mt-4 text-gray-500 max-w-xl mx-auto">
-      Beautiful and responsive React components to build your application or marketing pages quicker.
-    </p>
-    <div class="mt-6">
-      <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition">
-        Batafsil →
-      </a>
-    </div>
-  </section>
-  
-  <section class="py-10 bg-white">
-    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
-      <div class="shadow-lg rounded-lg overflow-hidden border">
-        <img src="./img/loiha1.png" alt="Loyiha 1 rasmi" class="w-full h-auto">
-      </div>
-      <div class="shadow-lg rounded-lg overflow-hidden border">
-        <img src="./img/loiha 3.png" alt="Loyiha 2 rasmi" class="w-full h-auto">
-      </div>
-      <div class="shadow-lg rounded-lg overflow-hidden border">
-        <img src="./img/loiha 4.png" alt="Loyiha 3 rasmi" class="w-full h-auto">
-      </div>
-    </div>
-  </section>
-  
-  <!--Taklif section -->
-  <section class="bg-gray-50 py-20 px-4 text-center">
-    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
-      Biz <span class="text-blue-600">kuchlilarni</span> tayyorlaymiz!
-    </h2>
-    <p class="mt-4 text-gray-500 max-w-xl mx-auto">
-      Beautiful and responsive React components to build your application or marketing pages quicker.
-    </p>
-    <div class="mt-6">
-      <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition">
-        Biz haqimizda →
-      </a>
-    </div>
-  </section>
+      <section class="bg-white text-center py-16 px-4">
+        <p
+          class="text-[12px] font-semibold text-blue-600 uppercase tracking-wide"
+        >
+          Premium Components
+        </p>
+        <h1 class="mt-2 text-[60px] md:text-4xl font-bold text-gray-800">
+          Bizning <span class="text-blue-600">loyihalar</span>
+        </h1>
+        <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+          Beautiful and responsive React components to build your application or
+          marketing pages quicker.
+        </p>
+        <div class="mt-6">
+          <a
+            href="#"
+            class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition"
+          >
+            Batafsil →
+          </a>
+        </div>
+      </section>
+
+      <section class="py-10 bg-white">
+        <div
+          class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"
+        >
+          <div class="shadow-lg rounded-lg overflow-hidden border">
+            <img
+              src="./img/loiha1.png"
+              alt="Loyiha 1 rasmi"
+              class="w-full h-auto"
+            />
+          </div>
+          <div class="shadow-lg rounded-lg overflow-hidden border">
+            <img
+              src="./img/loiha 3.png"
+              alt="Loyiha 2 rasmi"
+              class="w-full h-auto"
+            />
+          </div>
+          <div class="shadow-lg rounded-lg overflow-hidden border">
+            <img
+              src="./img/loiha 4.png"
+              alt="Loyiha 3 rasmi"
+              class="w-full h-auto"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--Taklif section -->
+      <section class="bg-gray-50 py-20 px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+          Biz <span class="text-blue-600">kuchlilarni</span> tayyorlaymiz!
+        </h2>
+        <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+          Beautiful and responsive React components to build your application or
+          marketing pages quicker.
+        </p>
+        <div class="mt-6">
+          <a
+            href="#"
+            class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition"
+          >
+            Biz haqimizda →
+          </a>
+        </div>
+      </section>
     </main>
-  
 
     <!--Footer section -->
     <footer class="bg-white text-gray-700 border-t">
       <div class="bg-blue-600 text-white px-4 py-6">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+        <div
+          class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center"
+        >
           <div class="flex items-center gap-4 mb-4 md:mb-0">
             <img src="./img/discord.svg" alt="Discord" class="" />
             <div>
               <h2 class="text-lg font-semibold">Biz bilan bog'lanish</h2>
-              <p class="text-sm text-white/80">Feel free to ask questions, reports, issues and meet new people</p>
+              <p class="text-sm text-white/80">
+                Feel free to ask questions, reports, issues and meet new people
+              </p>
             </div>
           </div>
-          <a href="#"
-            class="bg-white text-blue-600 px-5 py-4 rounded-md font-medium shadow hover:bg-blue-100 transition">
+          <a
+            href="#"
+            class="bg-white text-blue-600 px-5 py-4 rounded-md font-medium shadow hover:bg-blue-100 transition"
+          >
             #KhanAcademyga qo‘shilish
           </a>
         </div>
       </div>
-    
-      <div class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-5 gap-8">
+
+      <div
+        class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-5 gap-8"
+      >
         <div>
           <div class="flex items-center gap-2 mb-4">
             <img src="./img/logo (2).svg" alt="rasm" />
           </div>
           <p class="text-sm text-gray-600 leading-6">
-            Istiklol street,<br>
-            Tashkent, Uzbekistan<br>
+            Istiklol street,<br />
+            Tashkent, Uzbekistan<br />
             100136
           </p>
-    
-          <div class=" gap-4 mt-[6px]">
-            <img src="./img/socials.svg" alt="rasm">
+
+          <div class="gap-4 mt-[6px]">
+            <img src="./img/socials.svg" alt="rasm" />
           </div>
         </div>
-    
+
         <div>
           <h4 class="font-semibold mb-3 text-gray-800">Support</h4>
           <ul class="space-y-2 text-sm text-gray-600">
@@ -804,7 +937,7 @@
             <li><a href="#" class="hover:text-blue-600">Security</a></li>
           </ul>
         </div>
-    
+
         <div>
           <h4 class="font-semibold mb-3 text-gray-800">Product</h4>
           <ul class="space-y-2 text-sm text-gray-600">
@@ -814,31 +947,43 @@
             <li><a href="#" class="hover:text-blue-600">Contact</a></li>
           </ul>
         </div>
-    
+
         <div>
           <h4 class="font-semibold mb-3 text-gray-800">Security</h4>
           <ul class="space-y-2 text-sm text-gray-600">
             <li><a href="#" class="hover:text-blue-600">Privacy Policy</a></li>
-            <li><a href="#" class="hover:text-blue-600">Terms & Conditions</a></li>
+            <li>
+              <a href="#" class="hover:text-blue-600">Terms & Conditions</a>
+            </li>
             <li><a href="#" class="hover:text-blue-600">Events</a></li>
             <li><a href="#" class="hover:text-blue-600">Contact</a></li>
           </ul>
         </div>
-    
+
         <div>
           <h4 class="font-semibold mb-3 text-gray-800">Subscribe</h4>
-          <p class="text-sm text-gray-600 mb-4">Subscribe to get the latest news from us</p>
-          <form class="flex border border-gray-300 rounded-md overflow-hidden bg-white">
-            <input type="email" placeholder="hello@gmail.com"
-              class="w-full px-3 py-2 text-sm text-gray-800 focus:outline-none" />
-            <button type="submit" class="bg-blue-600 px-4 flex items-center justify-center hover:bg-blue-700 transition">
+          <p class="text-sm text-gray-600 mb-4">
+            Subscribe to get the latest news from us
+          </p>
+          <form
+            class="flex border border-gray-300 rounded-md overflow-hidden bg-white"
+          >
+            <input
+              type="email"
+              placeholder="hello@gmail.com"
+              class="w-full px-3 py-2 text-sm text-gray-800 focus:outline-none"
+            />
+            <button
+              type="submit"
+              class="bg-blue-600 px-4 flex items-center justify-center hover:bg-blue-700 transition"
+            >
               <img src="./img/btn.svg" alt="Send" class="" />
             </button>
           </form>
         </div>
       </div>
     </footer>
-    
+
       
   </body>
 </html>
