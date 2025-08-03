@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS bilan sahifa</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100">
+    <!--Header section-->
+    <header class="bg-white shadow-md py-2 px-10">
+      <div class="flex justify-between items-center flex-wrap gap-4">
+        <div class="min-[750px]:block max-w-[400px]">
+          <img
+            class="w-full transition duration-300 ease-in-out hover:brightness-75 hover:drop-shadow-lg hover:scale-105"
+            src="./img/logo (2).svg"
+            alt="rasm"
+          />
+        </div>
+        <navgatsiya
+          class="flex items-center justify-center gap-2 flex-wrap mx-auto text-[50px] font-bold"
+        >
+          <ul class="hidden min-[1024px]:flex gap-28 text-sm">
+            <li class="relative group transition-all duration-300 ease-in-out">
+              <a
+                href="#"
+                class="inline-block text-gray-900 group-hover:text-blue-500 transform group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-300 ease-in-out"
+              >
+                Asosiy
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </li>
+            <li class="relative group transition-all duration-300 ease-in-out">
+              <a
+                href="#"
+                class="inline-block text-gray-900 group-hover:text-blue-500 transform group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-300 ease-in-out"
+              >
+                Kurslarimiz
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </li>
+            <li class="relative group transition-all duration-300 ease-in-out">
+              <a
+                href="#"
+                class="inline-block text-gray-900 group-hover:text-blue-500 transform group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-300 ease-in-out"
+              >
+                Blog
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </li>
+            <li class="relative group transition-all duration-300 ease-in-out">
+              <a
+                href="#"
+                class="inline-block text-gray-900 group-hover:text-blue-500 transform group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-300 ease-in-out"
+              >
+                Biz haqimizda
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </li>
+            <li class="relative group transition-all duration-300 ease-in-out">
+              <a
+                href="#"
+                class="inline-block text-gray-900 group-hover:text-blue-500 transform group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-300 ease-in-out"
+              >
+                Bog’lanish
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </a>
+            </li>
+          </ul>
+        </navgatsiya>
+
+        <div class="flex items-center space-x-3 bg-gray-50 p-4 gap-15">
+          <img src="./img/search.svg" alt="rasm" />
+
+          <button
+            class="group flex items-center border border-gray-200 bg-white text-gray-800 text-sm font-medium px-3 py-2 rounded-md shadow-sm transition-all duration-300 hover:bg-blue-100 hover:text-blue-700"
+          >
+            EN
+            <svg
+              class="w-4 h-4 ml-1 text-gray-500 transition-transform duration-300 group-hover:rotate-180"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+
+          <button
+            class="group flex items-center border border-gray-200 bg-white text-blue-900 text-sm font-semibold px-4 py-2 rounded-md shadow-sm transition-all duration-300 hover:bg-blue-100 hover:text-blue-700"
+          >
+            Kirish
+            <svg
+              class="w-4 h-4 ml-2 text-blue-900 transition-transform duration-300 group-hover:translate-x-1"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="bg-gray-150 p-[50px] flex flex-col items-center justify-center text-center px-6 py-24 md:py-32 mt-[5px]"
+      >
+        <h1
+          class="text-[45px] sm:text-10xl md:text-[45px] font-bold leading-tight max-w-2xl"
+        >
+          <span class="text-[#1D72D2]">Dasturlashni</span>
+          <span class="text-gray-800"
+            >biz bilan qulay <br class="hidden md:block" />
+            muhitda o‘rganing</span
+          >
+        </h1>
+
+        <p
+          class="text-gray-600 sm:text-lg max-w-xl leading-relaxed mt-[35px] text-[#8A90A5]"
+        >
+          Khan Academy – bu siz izlagan akademiya bo‘lib, unda siz juda qisqa
+          muddatda istalgan<br />
+          dasturlash sohasida Junior darajasiga chiqa olasiz!
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row gap-4 mt-8 items-center justify-center"
+        >
+          <a
+            href="#"
+            class="bg-[#1D72D2] hover:bg-[#1664bb] text-white font-semibold py-3 px-6 rounded-lg shadow transition duration-300"
+          >
+            Boshlash →
+          </a>
+
+          <a
+            href="#"
+            class="bg-white border border-gray-300 rounded-lg px-4 py-3 hover:shadow-md transition duration-300 flex items-center gap-2 w-[160px] h-[52px] justify-center"
+          >
+            <img
+              src="./img/icons_github.svg"
+              alt="rasm"
+              class="h-5 w-5 object-contain"
+            />
+            <span class="text-gray-700 font-medium">GitHub</span>
+          </a>
+        </div>
+
+        <div
+          class="mt-10 bg-green-100 border border-green-300 text-green-800 px-3 py-2 rounded-[8px] shadow-md flex items-center gap-4 max-w-[400px] mt-[60px]"
+        >
+          <div class="flex-shrink-0">
+            <img
+              src="./img/icon.svg"
+              alt="Award Icon"
+              class="w-10 h-10 object-contain"
+            />
+          </div>
+
+          <div class="text-center">
+            <p class="text-[14px] text-[#323A56]">GitNation React Award</p>
+            <p class="font-bold text-[16px] leading-tight text-[#70C63B] mt-2">
+              Most Impactful Project <br />
+              to the Community
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!--Work section-->
+
+      <section
+        class="bg-[#FAFAFB] px-6 py-16 md:py-24 flex flex-col items-center"
+      >
+        <h1
+          class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight max-w-2xl text-center"
+        >
+          <span class="text-gray-800">Kam vaqtda </span>
+          <span class="text-[#1D72D2]">ko‘proq o‘rganish</span>
+        </h1>
+
+        <p
+          class="text-[#8A90A5] sm:text-lg text-base max-w-xl text-center leading-relaxed mt-6"
+        >
+          Khan akademiyasida juda qisqa muddatda istalgan
+          <br class="hidden sm:block" />
+          dasturlash sohasida Junior darajasiga chiqa olasiz
+        </p>
+
+        <div
+          class="mt-12 w-full max-w-6xl border border-[#E4E8EE] rounded-xl overflow-hidden flex flex-col md:flex-row items-center justify-between bg-white"
+        >
+          <div class="w-full md:w-1/2 relative aspect-[16/10] md:aspect-auto">
+            <img
+              src="./img/watch video.png"
+              alt="Video preview"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="w-full md:w-1/2 flex items-center justify-center p-6">
+            <div
+              class="w-full max-w-[270px] bg-white rounded-xl shadow-md overflow-hidden border border-gray-200"
+            >
+              <img
+                src="./img/coking room.png"
+                alt="rasm"
+                class="w-full h-[160px] object-cover"
+              />
+
+              <div class="p-3">
+                <div
+                  class="flex items-center text-sm text-gray-600 space-x-2 mb-2"
+                >
+                  <span
+                    class="px-2 py-0.5 bg-blue-100 text-blue-700 font-medium rounded"
+                    >PLUS</span
+                  >
+                  <span class="font-medium text-blue-700">VERIFIED</span>
+                  <span class="text-blue-700">• CAPE TOWN</span>
+                </div>
+
+                <h3 class="text-[18px] font-bold text-gray-900">
+                  Modern, Chic Penthouse
+                </h3>
+
+                <p class="text-gray-700 text-sm my-3">
+                  <span class="font-medium">$119</span> <span>/night</span>
+                </p>
+
+                <div class="flex items-center">
+                  <div class="w-[88px] h-[16px] overflow-hidden mr-2">
+                    <img
+                      src="./img/stars.svg"
+                      alt="stars"
+                      class="w-full h-full object-contain"
+                    />
+                  </div>
+                  <span class="text-blue-600 text-sm font-medium">4.5</span>
+                  <span class="text-gray-500 text-sm ml-1">(190)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Card secton-->
+
+      <section
+        class="bg-gray-150 p-[50px] px-6 py-16 md:py-24 flex flex-col items-center"
+      >
+        <h1
+          class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight max-w-2xl text-center"
+        >
+          <span class="text-gray-800">Bizning ustun </span>
+          <span class="text-[#1D72D2]">jihatlarimiz</span>
+        </h1>
+
+        <p
+          class="text-[#8A90A5] sm:text-lg text-base max-w-xl text-center leading-relaxed mt-6"
+        >
+          Quyida bizning ustun jihatlarimiz bilan tanishing
+        </p>
+        <cards class="bg-[#F9FBFC] py-16 px-6">
+          <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/moon.svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Kuchli Mentorlar
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/icon (2).svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Muntazam o‘rganish
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/moon.svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Qulay muhit
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/moon.svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Intensiv Darslar
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/moon.svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Ahil Jamoa
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+
+              <div
+                class="bg-white rounded-xl shadow-sm p-6 border border-transparent hover:border-blue-500 hover:shadow-lg transition duration-300"
+              >
+                <img
+                  src="./img/moon.svg"
+                  alt="Icon"
+                  class="w-10 h-10 mb-4 sm:w-12 sm:h-12"
+                />
+                <h3
+                  class="text-[20px] sm:text-[22px] font-semibold text-gray-800 mb-2"
+                >
+                  Amaliy darslar
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Webbrain UI strictly follows WAIARIA
+                  <br class="hidden sm:block" />
+                  standarts for all components strictly
+                  <br class="hidden sm:block" />
+                  follows.
+                </p>
+              </div>
+            </div>
+          </div>
+        </cards>
+      </section>
+
+      <!--Built section-->
+      <section
+        class="bg-[#FAFAFB] px-6 py-16 md:py-24 flex flex-col items-center"
+      >
+        <h1
+          class="text-[54px] sm:text-4xl md:text-5xl font-bold leading-tight max-w-6xl text-center"
+        >
+          <span class="text-gray-800">Kelajagingizni</span>
+          <span class="text-[#1D72D2]"
+            >Khan Academy <br />
+            bilan
+          </span>
+          <span class="text-gray-800">quring</span>
+        </h1>
+
+        <p
+          class="text-[#8A90A5] sm:text-lg text-base max-w-xl text-center leading-relaxed mt-[20px]"
+        >
+          A collection of websites and projects built with Webbrain UI
+        </p>
+        <a
+          href="#"
+          class="bg-[#1D72D2] hover:bg-[#1664bb] text-white font-semibold py-3 px-6 rounded-lg shadow transition duration-300 mt-[40px]"
+        >
+          Ko’proq ko’rish →
+        </a>
+
+        <div class="max-w-7xl mx-auto mt-[75px]">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:col-span-1 space-y-6">
+              <div
+                class="bg-white rounded-[12px] overflow-hidden shadow-md h-[260px]"
+              >
+                <img
+                  src="./img/project1.png"
+                  alt="rasm"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div
+                class="bg-white rounded-[12px] overflow-hidden shadow-md h-[260px]"
+              >
+                <img
+                  src="./img/project2.png"
+                  alt="rasm"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div
+              class="md:col-span-2 bg-white rounded-[12px] overflow-hidden shadow-md h-[545px]"
+            >
+              <img
+                src="./img/project3.png"
+                alt="rasm"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistika section -->
+      <section
+        class="bg-blue-600 text-white w-full max-w-[1920px] h-[478px] opacity-100 mx-auto flex items-center justify-center px-4"
+      >
+        <div class="text-center w-full">
+          <h2 class="text-[40px] md:text-4xl font-semibold mb-2 leading-snug">
+            <span class="font-bold">
+              Shiddat bilan o‘sayotgan <br />Khan Academy</span
+            >
+          </h2>
+          <p class="text-[20px] md:text-base text-blue-100 mb-10 mt-[20px]">
+            We're dedicated to improving the experience and performance of
+            Webbrain UI
+          </p>
+
+          <!-- Statistik raqamlar -->
+          <div
+            class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center w-full max-w-5xl mx-auto"
+          >
+            <div>
+              <div class="text-3xl mb-2"><i class="fas fa-download"></i></div>
+              <div class="text-[55px] font-bold">1.2M</div>
+              <div class="text-[18px] mt-1">Download per month</div>
+            </div>
+
+            <div class="border-l border-r border-blue-300 px-4">
+              <div class="text-3xl mb-2"><i class="fab fa-github"></i></div>
+              <div class="text-[55px] font-bold">25.1K</div>
+              <div class="text-[18px] mt-1">GitHub stars</div>
+            </div>
+
+            <div>
+              <div class="text-3xl mb-2">
+                <i class="fas fa-user-friends"></i>
+              </div>
+              <div class="text-[55px] font-bold">14</div>
+              <div class="text-[18px] mt-1">Core contributors</div>
+            </div>
+
+            <div class="border-l border-blue-300 px-4">
+              <div class="text-3xl mb-2"><i class="fab fa-discord"></i></div>
+              <div class="text-[55px] font-bold">6.2K</div>
+              <div class="text-[18px] mt-1">Discord members</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Team section-->
+      <section
+        class="bg-[#FAFAFB] px-6 py-16 md:py-24 flex flex-col items-center"
+      >
+        <h1
+          class="text-[54px] sm:text-4xl md:text-5xl font-bold leading-tight max-w-6xl text-center"
+        >
+          <span class="text-gray-800">Bizning professional </span>
+          <span class="text-[#1D72D2]">jamoamiz </span>
+        </h1>
+
+        <p
+          class="text-[#8A90A5] text-[20px] sm:text-lg text-base max-w-xl text-center leading-relaxed mt-[20px]"
+        >
+          A collection of websites and projects built with Webbrain UI
+        </p>
+
+        <a
+          href="#"
+          class="bg-[#1D72D2] hover:bg-[#1664bb] text-white font-semibold py-3 px-6 rounded-lg shadow transition duration-300 mt-[40px]"
+        >
+          Ko’proq ko’rish →
+        </a>
+
+        <div class="max-w-7xl mx-auto mt-[50px]">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6"
+          >
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+              <img
+                src="./img/cart1.png"
+                alt="rasm"
+                class="w-full h-56 object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-[18px] font-semibold text-gray-800">
+                  Cameron Williamson
+                </h3>
+                <p class="text-[16px] text-gray-500">Backend Developer</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden group">
+              <img
+                src="./img/card2.png"
+                alt="rasm"
+                class="w-full h-56 object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-[18px] font-semibold text-gray-800">
+                  Brooklyn Simmons
+                </h3>
+                <p class="text-[16px] text-gray-500">Frontend Developer</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+              <img
+                src="./img/cart3.png"
+                alt="Savannah Nguyen"
+                class="w-full h-56 object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-[18px] font-semibold text-gray-800">
+                  Savannah Nguyen
+                </h3>
+                <p class="text-[12px] text-gray-500">UX/UI Designer</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+              <img
+                src="./img/cart4.png"
+                alt="Darlene Robertson"
+                class="w-full h-56 object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-[18px] font-semibold text-gray-800">
+                  Darlene Robertson
+                </h3>
+                <p class="text-[16px] text-gray-500">Copywriter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Hamkorlik section-->
+
+      <section class="py-16 px-4 md:px-10 bg-blue-600">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+          <h1 class="text-[54px] md:text-4xl text-white font-bold mt-[20px] ">
+            Hamkorlik qilishga tayyormisiz?
+          </h1>
+
+          <p class="text-[18px] md:text-base text-blue-100 max-w-2xl mx-auto mt-[16px]">
+            Our maintainers devote their time, effort, and heart to ensure <br>
+            Weabrain UI keeps getting better. Support us by donating to our <br>
+            collective.
+          </p>
+
+          <div class="space-y-4">
+            <div
+              class="bg-white rounded-[10px] shadow-md flex items-center justify-between p-5 text-black"
+            >
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gray-200 rounded-full">
+                  <img src="./img/logo (1).svg" alt="" />
+                </div>
+                <div>
+                  <p class="font-semibold text-[18px]">Open Collective</p>
+                  <p class="text-sm text-gray-600">
+                    Sponsor the Webbrain UI maintainers
+                  </p>
+                </div>
+              </div>
+              <button
+                class="bg-blue-600 text-white px-4 py-1.5 rounded-md hover:bg-blue-700 text-sm"
+              >
+                Sponsor
+              </button>
+            </div>
+
+            <div
+              class="bg-white rounded-[10px] shadow-md flex items-center justify-between p-5 text-black"
+            >
+              <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gray-200 rounded-full">
+                  <img src="./img/logo (1).svg" alt="" />
+                </div>
+                <div>
+                  <p class="font-semibold text-[18px]">Open Collective</p>
+                  <p class="text-sm text-gray-600">
+                    Sponsor the Webbrain UI maintainers
+                  </p>
+                </div>
+              </div>
+              <button
+                class="bg-blue-600 text-white px-4 py-1.5 rounded-md hover:bg-blue-700 text-sm"
+              >
+                Sponsor
+              </button>
+            </div>
+          </div>
+          <div class="pt-14 px-4">
+            <h3 class="text-lg font-semibold text-white mb-6 text-center">
+              ORGANIZATION SPONSORS
+            </h3>
+            <div class="flex justify-center">
+              <div class="w-full max-w-[600px]">
+                <img
+                  src="./img/logo.svg"
+                  alt="Organization Sponsors"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-14 px-4">
+            <h3 class="text-lg font-semibold text-white mb-6 text-center">
+              INDIVIDUAL SPONSORS
+            </h3>
+            <div class="flex justify-center">
+              <div class="w-full max-w-[600px]">
+                <img
+                  src="./img/partners.svg"
+                  alt="Individual Sponsors"
+                  class="w-full h-auto object-contain"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+      <!--Loihalar section -->
+<section class="bg-white text-center py-16 px-4">
+    <p class="text-[12px] font-semibold text-blue-600 uppercase tracking-wide">Premium Components</p>
+    <h1 class="mt-2 text-[60px] md:text-4xl font-bold text-gray-800">
+      Bizning <span class="text-blue-600">loyihalar</span>
+    </h1>
+    <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+      Beautiful and responsive React components to build your application or marketing pages quicker.
+    </p>
+    <div class="mt-6">
+      <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition">
+        Batafsil →
+      </a>
+    </div>
+  </section>
+  
+  <section class="py-10 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <div class="shadow-lg rounded-lg overflow-hidden border">
+        <img src="./img/loiha1.png" alt="Loyiha 1 rasmi" class="w-full h-auto">
+      </div>
+      <div class="shadow-lg rounded-lg overflow-hidden border">
+        <img src="./img/loiha 3.png" alt="Loyiha 2 rasmi" class="w-full h-auto">
+      </div>
+      <div class="shadow-lg rounded-lg overflow-hidden border">
+        <img src="./img/loiha 4.png" alt="Loyiha 3 rasmi" class="w-full h-auto">
+      </div>
+    </div>
+  </section>
+  
+  <!--Taklif section -->
+  <section class="bg-gray-50 py-20 px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+      Biz <span class="text-blue-600">kuchlilarni</span> tayyorlaymiz!
+    </h2>
+    <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+      Beautiful and responsive React components to build your application or marketing pages quicker.
+    </p>
+    <div class="mt-6">
+      <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-700 transition">
+        Biz haqimizda →
+      </a>
+    </div>
+  </section>
+    </main>
+  
+
+    <!--Footer section -->
+    <footer class="bg-white text-gray-700 border-t">
+      <div class="bg-blue-600 text-white px-4 py-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+          <div class="flex items-center gap-4 mb-4 md:mb-0">
+            <img src="./img/discord.svg" alt="Discord" class="" />
+            <div>
+              <h2 class="text-lg font-semibold">Biz bilan bog'lanish</h2>
+              <p class="text-sm text-white/80">Feel free to ask questions, reports, issues and meet new people</p>
+            </div>
+          </div>
+          <a href="#"
+            class="bg-white text-blue-600 px-5 py-4 rounded-md font-medium shadow hover:bg-blue-100 transition">
+            #KhanAcademyga qo‘shilish
+          </a>
+        </div>
+      </div>
+    
+      <div class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-5 gap-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <img src="./img/logo (2).svg" alt="rasm" />
+          </div>
+          <p class="text-sm text-gray-600 leading-6">
+            Istiklol street,<br>
+            Tashkent, Uzbekistan<br>
+            100136
+          </p>
+    
+          <div class=" gap-4 mt-[6px]">
+            <img src="./img/socials.svg" alt="rasm">
+          </div>
+        </div>
+    
+        <div>
+          <h4 class="font-semibold mb-3 text-gray-800">Support</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="#" class="hover:text-blue-600">Team</a></li>
+            <li><a href="#" class="hover:text-blue-600">Careers</a></li>
+            <li><a href="#" class="hover:text-blue-600">Blog</a></li>
+            <li><a href="#" class="hover:text-blue-600">Security</a></li>
+          </ul>
+        </div>
+    
+        <div>
+          <h4 class="font-semibold mb-3 text-gray-800">Product</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="#" class="hover:text-blue-600">Clinical Board</a></li>
+            <li><a href="#" class="hover:text-blue-600">News</a></li>
+            <li><a href="#" class="hover:text-blue-600">Events</a></li>
+            <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+          </ul>
+        </div>
+    
+        <div>
+          <h4 class="font-semibold mb-3 text-gray-800">Security</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li><a href="#" class="hover:text-blue-600">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-blue-600">Terms & Conditions</a></li>
+            <li><a href="#" class="hover:text-blue-600">Events</a></li>
+            <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+          </ul>
+        </div>
+    
+        <div>
+          <h4 class="font-semibold mb-3 text-gray-800">Subscribe</h4>
+          <p class="text-sm text-gray-600 mb-4">Subscribe to get the latest news from us</p>
+          <form class="flex border border-gray-300 rounded-md overflow-hidden bg-white">
+            <input type="email" placeholder="hello@gmail.com"
+              class="w-full px-3 py-2 text-sm text-gray-800 focus:outline-none" />
+            <button type="submit" class="bg-blue-600 px-4 flex items-center justify-center hover:bg-blue-700 transition">
+              <img src="./img/btn.svg" alt="Send" class="" />
+            </button>
+          </form>
+        </div>
+      </div>
+    </footer>
+    
+      
+  </body>
+</html>
